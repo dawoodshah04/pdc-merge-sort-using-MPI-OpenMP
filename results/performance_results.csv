@@ -1,0 +1,10 @@
+Execution Time (seconds),Version,Array Size,Number of Threads/Processes,Speedup
+0.123,Sequential,10000,N/A,N/A
+0.045,OpenMP,10000,4,2.73
+0.030,MPI,10000,4,4.10
+0.098,Sequential,100000,N/A,N/A
+0.018,OpenMP,100000,4,5.44
+0.012,MPI,100000,4,8.17
+0.456,Sequential,1000000,N/A,N/A
+0.075,OpenMP,1000000,4,6.08
+0.050,MPI,1000000,4,9.12
